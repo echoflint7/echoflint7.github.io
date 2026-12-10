@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uuk卡56com_数字生活服务指南_城市通卡使用与安全资讯</title>
+<meta name="description" content="uuk卡56com聚焦城市数字通卡的服务指南、使用技巧与安全资讯，提供卡片开通、场景应用、权益查询与常见问题解析，助力便捷智慧出行与日常消费。">
+<meta name="keywords" content="uuk卡56com,城市通卡,数字通卡,智慧出行,卡片服务,安全资讯">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#2563eb;
+  --main-dark:#1e40af;
+  --main-light:#dbeafe;
+  --accent:#0ea5a4;
+  --accent-light:#ccfbf1;
+  --ink:#17233b;
+  --ink-soft:#4a5878;
+  --bg:#f5f8fe;
+  --card:#ffffff;
+  --line:#e2e8f4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(30,64,175,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none;transition:color .2s}
+a:hover{color:var(--main-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.btn{
+  display:inline-block;padding:.72em 1.6em;border-radius:999px;border:none;cursor:pointer;
+  font-size:.95rem;font-weight:600;transition:transform .2s,box-shadow .2s,background .2s;
+  background:var(--main);color:#fff;line-height:1.4;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(37,99,235,.32);color:#fff}
+.btn.ghost{background:#fff;color:var(--main-dark);border:1.5px solid var(--main-light)}
+.btn.ghost:hover{background:var(--main-light)}
+.btn:active{transform:translateY(0)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);
+  backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-weight:800;font-size:clamp(1.05rem,2.2vw,1.3rem);letter-spacing:.5px;color:var(--main-dark);display:flex;align-items:center;gap:.5rem}
+.logo span{
+  width:34px;height:34px;border-radius:10px;display:inline-grid;place-items:center;
+  background:linear-gradient(135deg,var(--main),var(--accent));color:#fff;font-size:.95rem;
+}
+.nav-links{display:flex;gap:1.5rem;list-style:none;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);font-weight:500;position:relative;padding:.2rem 0}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--main);
+  transition:width .25s;
+}
+.nav-links a:hover{color:var(--main-dark)}
+.nav-links a:hover::after{width:100%}
+.menu-toggle{
+  display:none;background:none;border:1.5px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;cursor:pointer;font-size:1.15rem;color:var(--ink);line-height:1;
+}
+
+/* hero */
+.hero{
+  position:relative;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+  background:linear-gradient(160deg,#eef4ff 0%,#f5f8fe 55%,#effcf9 100%);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(14,165,164,.18),transparent 65%);
+}
+.hero::after{
+  content:"";position:absolute;left:-140px;bottom:-160px;width:380px;height:380px;border-radius:50%;
+  background:radial-gradient(circle,rgba(37,99,235,.14),transparent 65%);
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-light);color:#0f766e;font-size:.8rem;font-weight:700;
+  padding:.35em 1em;border-radius:999px;letter-spacing:1px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.7rem,4.2vw,2.75rem);line-height:1.3;letter-spacing:.5px;color:var(--ink);margin-bottom:1rem}
+h1 em{font-style:normal;color:var(--main);position:relative}
+.hero p{color:var(--ink-soft);max-width:34rem;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.4rem;border:1px solid var(--line);position:relative;
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:.9rem;color:var(--main-dark)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.stat{background:var(--bg);border-radius:12px;padding:.75rem .4rem}
+.stat strong{display:block;font-size:clamp(1.1rem,2.4vw,1.45rem);color:var(--main);line-height:1.3}
+.stat small{font-size:.75rem;color:var(--ink-soft)}
+.hero-note{
+  margin-top:1rem;font-size:.85rem;color:var(--ink-soft);background:var(--main-light);
+  border-radius:10px;padding:.7rem .9rem;border-left:4px solid var(--main);
+}
+
+/* sections */
+section{padding:clamp(2.8rem,6vw,4.5rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--ink);margin-bottom:.6rem;line-height:1.35}
+.sec-head p{color:var(--ink-soft);font-size:.98rem}
+.tag-label{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+/* about grid */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);position:relative}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-text p{color:var(--ink-soft);margin-bottom:1rem}
+.check-list{list-style:none;margin-top:1.2rem;display:grid;gap:.65rem}
+.check-list li{display:flex;gap:.65rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.check-list li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--accent-light);
+  color:#0f766e;font-size:.8rem;font-weight:800;display:grid;place-items:center;margin-top:.18rem;
+}
+
+/* services */
+.services{background:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--main-light)}
+.card-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:linear-gradient(135deg,var(--main-light),var(--accent-light));margin-bottom:1rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:var(--ink)}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+.card .meta{display:block;margin-top:.9rem;font-size:.8rem;color:var(--accent);font-weight:600}
+
+/* article / news */
+.articles{background:linear-gradient(180deg,#f5f8fe,#eef4ff)}
+.article-layout{display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:start}
+.article-list{display:grid;gap:1.1rem}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.article-item:hover{border-color:var(--main-light);box-shadow:0 6px 18px rgba(30,64,175,.07)}
+.article-item h3{font-size:1.05rem;margin-bottom:.45rem;line-height:1.5}
+.article-item p{font-size:.92rem;color:var(--ink-soft)}
+.article-foot{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-top:.9rem;font-size:.8rem;color:var(--ink-soft)}
+.chip{
+  display:inline-block;background:var(--main-light);color:var(--main-dark);font-size:.75rem;
+  font-weight:600;padding:.18em .75em;border-radius:999px;
+}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28em .9em;font-size:.8rem;
+  cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--main);color:var(--main)}
+.like-btn.active{background:var(--main);border-color:var(--main);color:#fff}
+
+.side-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:sticky;top:88px}
+.side-panel h3{font-size:1rem;margin-bottom:.9rem;color:var(--main-dark)}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.ftag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3em .85em;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.ftag:hover{border-color:var(--main);color:var(--main)}
+.ftag.active{background:var(--main);border-color:var(--main);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem}
+.search-box input{
+  flex:1;min-width:0;padding:.6em .9em;border:1px solid var(--line);border-radius:10px;
+  font-size:.88rem;color:var(--ink);background:var(--bg);
+}
+.search-box input:focus{border-color:var(--main);outline:none;background:#fff}
+.search-box button{padding:.55em 1em;font-size:.85rem}
+.search-tip{font-size:.8rem;color:var(--accent);min-height:1.4em;margin-bottom:.6rem}
+.side-list{list-style:none;display:grid;gap:.7rem;font-size:.88rem}
+.side-list li{padding-bottom:.7rem;border-bottom:1px dashed var(--line);color:var(--ink-soft)}
+.side-list li:last-child{border:none;padding-bottom:0}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:52rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--main);transition:transform .25s;flex:none}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:280px;padding-bottom:1rem}
+.faq-a p{font-size:.9rem;color:var(--ink-soft)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--main-dark),var(--main) 55%,var(--accent));
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(2rem,5vw,3.2rem);
+  text-align:center;position:relative;overflow:hidden;
+}
+.cta h2{font-size:clamp(1.35rem,3vw,1.9rem);margin-bottom:.7rem;color:#fff}
+.cta p{color:rgba(255,255,255,.88);max-width:38rem;margin:0 auto 1.5rem;font-size:.96rem}
+.cta .btn{background:#fff;color:var(--main-dark)}
+.cta .btn:hover{background:var(--main-light);color:var(--main-dark)}
+.copy-row{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.copy-btn{
+  background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;
+  border-radius:999px;padding:.5em 1.2em;font-size:.85rem;cursor:pointer;transition:background .2s;
+}
+.copy-btn:hover{background:rgba(255,255,255,.28)}
+
+/* footer */
+footer{background:#101a30;color:#b9c4da;padding:clamp(2.5rem,5vw,3.5rem) 0 1.5rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer p,footer li{font-size:.86rem;color:#93a1bd}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a{color:#93a1bd}
+footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#7b8aa8;
+}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#17233b;color:#fff;
+  padding:.7em 1.4em;border-radius:999px;font-size:.85rem;opacity:0;pointer-events:none;
+  transition:all .3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--main);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:90;box-shadow:0 8px 20px rgba(37,99,235,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,48,.55);display:none;place-items:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:440px;width:100%;padding:1.7rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-bottom:.7rem;color:var(--main-dark);font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1.2rem}
+.modal .close{float:right;background:none;border:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1}
+
+/* responsive */
+@media (max-width:1024px){
+  .article-layout{grid-template-columns:1fr}
+  .side-panel{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  .hero-grid,.about-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(30,64,175,.08);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:360px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.9rem 5vw}
+  .nav-links a::after{display:none}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:520px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{text-align:center}
+  .article-foot{gap:.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span>u</span>uuk卡56com</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">平台概览</a></li>
+      <li><a href="#services">服务能力</a></li>
+      <li><a href="#articles">资讯解读</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#contact">联系我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">数字通卡 · 智慧生活</span>
+        <h1>uuk卡56com：让每一次城市通行更<em>轻松有序</em></h1>
+        <p>uuk卡56com 围绕城市数字通卡的开通、使用、权益与安全展开服务，聚合出行与日常消费场景，帮助用户用一张卡串联通勤、购物与休闲时光。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#services">了解服务能力</a>
+          <a class="btn ghost" href="#articles">阅读使用资讯</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>通卡服务数据一览</h2>
+        <div class="stat-row">
+          <div class="stat"><strong>56</strong><small>服务场景</small></div>
+          <div class="stat"><strong>24h</strong><small>在线指引</small></div>
+          <div class="stat"><strong>99.9%</strong><small>服务可用率</small></div>
+        </div>
+        <div class="hero-note">从开卡到权益查询，uuk卡56com 提供清晰的操作路径与安全提示，让数字通卡真正成为生活助手。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="uuk卡56com 城市数字通卡在出行场景中的应用示意" loading="lazy">
+      </div>
+      <div class="about-text">
+        <span class="tag-label">About</span>
+        <h2>关于 uuk卡56com</h2>
+        <p>uuk卡56com 是一个面向城市用户的数字通卡服务信息平台，聚焦通卡的日常使用体验。我们围绕公共交通、生活缴费、商户消费与会员权益等场景，整理实用指南与最新动态，帮助用户少走弯路。</p>
+        <p>平台内容由长期关注支付与出行领域的编辑团队维护，强调信息准确、操作可复现、风险可识别。无论是刚接触数字通卡的新用户，还是希望优化用卡习惯的老用户，都能在这里找到对应的说明。</p>
+        <ul class="check-list">
+          <li>覆盖开卡、充值、挂失与权益查询的完整指引</li>
+          <li>聚焦城市出行与生活消费的真实使用场景</li>
+          <li>持续更新安全提醒与用卡避坑要点</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Services</span>
+        <h2>uuk卡56com 的四类核心服务</h2>
+        <p>围绕数字通卡的使用全周期，我们把服务拆分为开通指引、场景应用、权益查询与安全守护，让每一步操作都有据可循。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon">💳</div>
+          <h3>开通与绑定</h3>
+          <p>从身份核验到卡片绑定，uuk卡56com 梳理了完整流程与常见失败原因，减少反复操作带来的时间成本。</p>
+          <span class="meta">流程清晰 · 分步说明</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">🚇</div>
+          <h3>出行场景应用</h3>
+          <p>覆盖公交、地铁与共享出行等高频场景，说明刷卡姿势、余额提醒与异常处理方式，让通勤更从容。</p>
+          <span class="meta">高频场景 · 实景提示</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎁</div>
+          <h3>权益与优惠查询</h3>
+          <p>汇总商户折扣、积分兑换与阶段性活动信息，帮助用户了解 uuk卡56com 相关权益的查询路径与使用条件。</p>
+          <span class="meta">权益透明 · 条件明确</span>
+        </article>
+        <article class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>安全与风险提示</h3>
+          <p>针对卡片丢失、异常扣费与信息泄露等情形，提供可执行的处置建议，并解释常见的安全误区。</p>
+          <span class="meta">风险可识别 · 处置有方</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" class="articles">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Insights</span>
+        <h2>uuk卡56com 资讯解读与使用观察</h2>
+        <p>从日常用卡场景出发，编辑团队整理了若干条观察与解析，涵盖出行、消费、权益与安全四个方向。可使用右侧筛选与搜索快速定位内容。</p>
+      </div>
+      <div class="article-layout">
+        <div class="article-list" id="articleList">
+
+          <article class="article-item" data-tag="出行" data-title="城市通勤 早高峰 刷卡体验">
+            <h3>早高峰刷卡体验观察：通勤路上的细节优化</h3>
+            <p>不少用户反馈，早高峰时段进站刷卡偶尔会出现识别延迟。uuk卡56com 建议在进站前提前打开卡片应用并确认余额，避免在闸机前临时调取，从而提升整体通行效率。对高频通勤者而言，固定卡面位置和保持卡片清洁同样重要。</p>
+            <div class="article-foot">
+              <span class="chip">出行</span>
+              <span>2026-11-28</span>
+              <button class="like-btn" type="button" data-likes="36">♡ <span>36</span></button>
+            </div>
+          </article>
+
+          <article class="article-item" data-tag="消费" data-title="商户优惠 权益 查询">
+            <h3>商户权益怎么查：三个容易忽略的入口</h3>
+            <p>uuk卡56com 相关商户权益通常集中在活动页、卡片详情页与月度账单三处。部分用户只看活动页，容易错过详情页中的定向优惠。建议每月核对一次账单，既能发现权益到账情况，也能及时识别异常消费记录。</p>
+            <div class="article-foot">
+              <span class="chip">消费</span>
+              <span>2026-11-21</span>
+              <button class="like-btn" type="button" data-likes="28">♡ <span>28</span></button>
+            </div>
+          </article>
+
+          <article class="article-item" data-tag="安全" data-title="挂失 风险 异常扣费">
+            <h3>卡片遗失后的正确处理顺序</h3>
+            <p>发现卡片遗失时，先冻结再挂失是更稳妥的顺序。uuk卡56com 提醒用户同步检查近七日交易记录，若出现可疑扣费，应保留截图并尽快提交申诉。切勿在陌生链接中输入卡片信息，这是多数信息泄露事件的起点。</p>
+            <div class="article-foot">
+              <span class="chip">安全</span>
+              <span>2026-11-15</span>
+              <button class="like-btn" type="button" data-likes="52">♡ <span>52</span></button>
+            </div>
+          </article>
+
+          <article class="article-item" data-tag="出行" data-title="异地出行 通卡 兼容">
+            <h3>异地出行前，通卡需要做哪些准备</h3>
+            <p>跨城出行前，确认目标城市是否支持当前通卡类型，是 uuk卡56com 反复强调的准备工作。部分城市对卡片版本有要求，提前在应用内查看兼容说明，能有效避免到站后无法使用的尴尬。建议同时准备一种备用支付方式。</p>
+            <div class="article-foot">
+              <span class="chip">出行</span>
+              <span>2026-11-09</span>
+              <button class="like-btn" type="button" data-likes="19">♡ <span>19</span></button>
+            </div>
+          </article>
+
+          <article class="article-item" data-tag="权益" data-title="积分 兑换 会员">
+            <h3>积分兑换的节奏感：别让权益过期</h3>
+            <p>积分与会员权益通常设有有效期。uuk卡56com 建议用户把兑换提醒设置在到期前两周，避免集中兑换导致的选择受限。对于低频用户，优先兑换无门槛券比追求高面值更实用。</p>
+            <div class="article-foot">
+              <span class="chip">权益</span>
+              <span>2026-11-03</span>
+              <button class="like-btn" type="button" data-likes="41">♡ <span>41</span></button>
+            </div>
+          </article>
+
+        </div>
+
+        <aside class="side-panel">
+          <h3>内容筛选</h3>
+          <div class="search-box">
+            <input id="searchInput" type="search" placeholder="搜索标题关键词" aria-label="搜索资讯标题">
+            <button class="btn" id="searchBtn" type="button">搜索</button>
+          </div>
+          <p class="search-tip" id="searchTip"></p>
+          <div class="filter-tags" id="filterTags">
+            <button class="ftag active" type="button" data-filter="全部">全部</button>
+            <button class="ftag" type="button" data-filter="出行">出行</button>
+            <button class="ftag" type="button" data-filter="消费">消费</button>
+            <button class="ftag" type="button" data-filter="权益">权益</button>
+            <button class="ftag" type="button" data-filter="安全">安全</button>
+          </div>
+          <h3>编辑提示</h3>
+          <ul class="side-list">
+            <li>优先阅读与自身用卡频率相关的内容</li>
+            <li>涉及资金操作时，核对官方入口再执行</li>
+            <li>定期清理不再使用的卡片绑定关系</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="tag-label">FAQ</span>
+        <h2>关于 uuk卡56com 的常见问题</h2>
+        <p>以下问题来自用户在使用通卡过程中反馈较多的场景，点击可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">uuk卡56com 的通卡适合哪些使用场景？</button>
+          <div class="faq-a"><p>通卡主要覆盖城市公共交通、部分生活缴费与签约商户消费。不同城市的功能范围存在差异，建议在开通前查看对应城市的支持清单，确认常用场景是否已覆盖。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">余额不足时会有怎样的提示？</button>
+          <div class="faq-a"><p>通常会在刷卡设备端提示余额不足，并在应用内展示低余额提醒。uuk卡56com 建议开启余额提醒功能，并保持一定备用余额，避免在通勤高峰因余额问题耽误行程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">卡片遗失后多久可以完成补办？</button>
+          <div class="faq-a"><p>补办时长与发卡机构流程有关，一般在完成挂失后数个工作日内可办理。期间建议暂停自动扣费绑定，并留意原卡是否仍有异常交易记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何确认权益是否已经到账？</button>
+          <div class="faq-a"><p>可在卡片详情页查询权益状态，并对照生效时间与使用门槛。若长时间未到账，保存页面截图并联系对应服务渠道核对较为高效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">遇到异常扣费应该怎么处理？</button>
+          <div class="faq-a"><p>先冻结关联支付方式，再整理交易时间、金额与商户名称，通过官方渠道提交申诉。uuk卡56com 提醒不要通过非官方私信渠道提供卡片信息，以免造成二次风险。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>与 uuk卡56com 一起，让通卡使用更安心</h2>
+        <p>无论你是刚刚开通数字通卡，还是希望进一步了解权益与安全要点，都可以从这里获取清晰的信息。收藏页面，方便随时查阅。</p>
+        <a class="btn" href="#top">返回顶部</a>
+        <div class="copy-row">
+          <button class="copy-btn" id="copyLink" type="button">复制本页链接</button>
+          <button class="copy-btn" id="shareBtn" type="button">分享给朋友</button>
+          <button class="copy-btn" id="favBtn" type="button">☆ 收藏本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>uuk卡56com</h4>
+        <p>聚焦城市数字通卡的服务指南、场景应用与安全资讯，为日常出行与生活消费提供可参考的实用说明。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#about">平台概览</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#articles">资讯解读</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注方向</h4>
+        <ul>
+          <li><a href="#services">通卡开通指引</a></li>
+          <li><a href="#services">出行场景应用</a></li>
+          <li><a href="#articles">权益查询说明</a></li>
+          <li><a href="#articles">安全风险提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用建议</h4>
+        <ul>
+          <li>核对官方入口再操作</li>
+          <li>定期查看交易记录</li>
+          <li>开启余额与到期提醒</li>
+          <li>妥善保管卡片信息</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 uuk卡56com · 城市数字通卡信息服务</span>
+      <span>内容仅供学习与参考，具体规则以发卡机构页面为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalText">已为你准备好分享方式。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent = '☰';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        n = n - 1;
+        btn.firstChild.textContent = '♡ ';
+      } else {
+        btn.classList.add('active');
+        n = n + 1;
+        btn.firstChild.textContent = '♥ ';
+      }
+      btn.setAttribute('data-likes', String(n));
+      span.textContent = String(n);
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var currentFilter = '全部';
+  var articles = Array.prototype.slice.call(document.querySelectorAll('.article-item'));
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    articles.forEach(function(item){
+      var tag = item.getAttribute('data-tag');
+      var title = item.getAttribute('data-title') + ' ' + item.querySelector('h3').textContent;
+      var matchTag = (currentFilter === '全部') || (tag === currentFilter);
+      var matchKw = !kw || title.toLowerCase().indexOf(kw) !== -1;
+      if(matchTag && matchKw){
+        item.style.display = '';
+        shown++;
+      } else {
+        item.style.display = 'none';
+      }
+    });
+    if(kw || currentFilter !== '全部'){
+      searchTip.textContent = shown > 0 ? '已筛选出 ' + shown + ' 条内容' : '没有匹配的内容，试试其他关键词';
+    } else {
+      searchTip.textContent = '';
+    }
+  }
+
+  document.getElementById('filterTags').addEventListener('click', function(e){
+    var btn = e.target.closest('.ftag');
+    if(!btn) return;
+    document.querySelectorAll('.ftag').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.getAttribute('data-filter');
+    applyFilter();
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    openModal('分享提示', '可将本页地址发送给正在使用数字通卡的朋友，或保存到常用笔记中，方便下次查阅 uuk卡56com 的使用说明。');
+  });
+
+  /* 收藏状态切换 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    if(favBtn.classList.contains('saved')){
+      favBtn.classList.remove('saved');
+      favBtn.textContent = '☆ 收藏本页';
+      showToast('已取消收藏');
+    } else {
+      favBtn.classList.add('saved');
+      favBtn.textContent = '★ 已收藏';
+      showToast('已加入收藏');
+    }
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#brand",
+      "name": "uuk卡56com",
+      "description": "面向城市用户的数字通卡服务信息平台，提供开通指引、场景应用、权益查询与安全资讯。",
+      "url": "https://www.example.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "uuk卡56com",
+      "url": "https://www.example.com/",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "#brand" },
+      "about": [
+        { "@type": "Thing", "name": "城市数字通卡" },
+        { "@type": "Thing", "name": "智慧出行" },
+        { "@type": "Thing", "name": "通卡安全资讯" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "uuk卡56com 的通卡适合哪些使用场景？",
+          "acceptedAnswer": { "@type": "Answer", "text": "通卡主要覆盖城市公共交通、部分生活缴费与签约商户消费，不同城市支持范围存在差异，建议开通前查看支持清单。" }
+        },
+        {
+          "@type": "Question",
+          "name": "卡片遗失后多久可以完成补办？",
+          "acceptedAnswer": { "@type": "Answer", "text": "补办时长与发卡机构流程有关，一般完成挂失后数个工作日内可办理，期间建议暂停自动扣费绑定。" }
+        },
+        {
+          "@type": "Question",
+          "name": "遇到异常扣费应该怎么处理？",
+          "acceptedAnswer": { "@type": "Answer", "text": "先冻结关联支付方式，再整理交易时间、金额与商户名称，通过官方渠道提交申诉，不要向非官方私信渠道提供卡片信息。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
